@@ -1,14 +1,10 @@
-- 👋 Hi, I’m @Jeong-AYeong
-- 👀 I’m interested in Facial animation, Computer graphics, Computer vision
-- 🌱 I’m currently learning 3DGS Head Avatar
-- 📫 contact me jyy1401@kaist.ac.kr
-- ❤️ I'm a Master's student at KAIST's VML lab.
-- 💻 My major is Artificial Intelligence.
-- ✨
-- 🥇
-- 💞️
+## Hi there, I'm Ayeong 👋
 
-<!---
-joung-Ayoung/joung-Ayoung is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🎓 M.S. student at Visual Media Lab, KAIST
+- 🎓 B.S. in Artificial Intelligence at Chonnam National University
+- 🔬 My research focuses on 3D facial animation and visual perception.
+- 👀 I'm interested in Computer Graphics, Computer Vision, and Multimodal AI.
+- 🌱 Currently exploring interactive 3D graphics and geometry processing.
+- 📝 Published research at SIGGRAPH 2026 and ICPR 2024.
+- 💻 I enjoy turning research ideas into interactive applications.
+- 📫 Reach me at [jyy1401@kaist.ac.kr](mailto:jyy1401@kaist.ac.kr)
